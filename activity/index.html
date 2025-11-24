@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Random Activity Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Random Activity Explorer</h2>
+
+    <!-- Dropdown (requirement 3) -->
+    <select id="typeSelect">
+        <option value="">Any Type</option>
+        <option value="education">Education</option>
+        <option value="recreational">Recreational</option>
+        <option value="social">Social</option>
+        <option value="charity">Charity</option>
+        <option value="cooking">Cooking</option>
+        <option value="relaxation">Relaxation</option>
+        <option value="busywork">Busywork</option>
+    </select>
+
+    <button id="btn">Get Another Activity</button>
+
+    <!-- Card UI -->
+    <div id="card">
+        <p id="loading">Loading activity...</p>
+        <h3 id="activity"></h3>
+        <p id="type"></p>
+        <p id="participants"></p>
+        <p id="error"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

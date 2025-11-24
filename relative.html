@@ -1,0 +1,85 @@
+<DOCTYPE! html>
+<html>
+<head>
+<title></title>
+<style>
+
+.static{
+border:2px solid black;
+background-color:beige;
+height:400px;
+width:400px;
+position:static;
+margin-bottom:10px;
+text-align:center;
+}
+
+.relative{
+border:2px solid black;
+background-color:beige;
+height:400px;
+width:400px;
+position:relative
+bottom:10px;
+text-align:center;
+left:20px;
+top:50px;
+}
+
+.absolute{
+border:2px solid black;
+background-color:beige;
+height:200px;
+width:300px;
+position:absolute;
+text-align:center;
+top:100px;
+left:80px;
+}
+
+.fixed{
+border:2px solid black;
+background-color:beige;
+height:50px;
+width:200px;
+position:fixed;
+text-align:center;
+right:0px;
+top:10px;
+}
+
+.sticky{
+border:2px solid black;
+background-color:beige;
+height:50px;
+width:200px;
+position:sticky;
+text-align:center;
+top:0px;
+left:500px;
+}
+
+</style>
+</head>
+<body>
+<div class="sticky">relative5</div>
+<div class="static">relative1</div>
+
+<div class="relative">relative2</div>
+<div class="absolute">relative3</div>
+<div class="fixed">relative4</div>
+
+<p>hello</p>
+<p>hello</p>
+<p>hello</p>
+<p>hello</p>
+<p>hello</p>
+<p>hello</p>
+<p>hello</p>
+<p>hello</p>
+
+<p>hello</p>
+
+<p style="height:500px">hello</p>
+</body>
+</html>

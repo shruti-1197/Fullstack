@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+</head>
+<body>
+    <div>
+        <input id="inp" type="text">
+        <button id="btn">Get Weather</button>
+    </div>
+
+    <script>
+        let inputBox = document.getElementById("inp");
+        let button = document.getElementById("btn");
+
+        async function getWeather(){
+          let city = inputBox.value;
+
+          let response = await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${city}&count=1&language=en&format=json`);
+          let geoData = await response.json();
+
+          console.log(geoData.results[0]);
+
+          let { latitude, longitude } = geoData.results[0];
+
+          console.log(latitude);
+          console.log(longitude);
+
+          // -------- Add Temperature Fetch Here ----------
+          let weatherResponse = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current=temperature_2m`);
+
+          let weatherData = await weatherResponse.json();
+          let temperature = weatherData.current.temperature_2m;
+
+          console.log("Temperature:", temperature + "°C");
+        }
+
+        button.addEventListener("click", getWeather);
+    </script>
+</body>
+</html>

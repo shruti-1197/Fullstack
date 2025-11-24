@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>The Band</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #000;
+      color: white;
+      text-align: center;
+    }
+    header {
+      background-image: url("https://www.w3schools.com/w3images/la.jpg");
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    nav {
+      background-color: black;
+      padding: 10px 0;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      font-family: Verdana, sans-serif;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      max-width: 800px;
+      margin: 80px auto 40px auto;
+      padding: 20px;
+      background-color: #111;
+      border-radius: 8px;
+    }
+    .band-members {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 20px;
+    }
+    .band-member {
+      width: 30%;
+    }
+    .band-member img {
+      width: 100%;
+      border-radius: 50%;
+    }
+    ul.tour-list {
+      list-style: none;
+      padding: 0;
+    }
+    ul.tour-list li {
+      background-color: #222;
+      margin: 10px 0;
+      padding: 10px;
+      border-radius: 5px;
+    }
+    button {
+      background-color: black;
+      color: white;
+      border: 1px solid white;
+      padding: 8px 12px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background-color: white;
+      color: black;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 8px;
+      margin: 5px 0 15px 0;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+    footer {
+      background-color: #222;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#band">BAND</a>
+    <a href="#tour">TOUR</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home">
+    <h1 style="background-color: rgba(0,0,0,0.6); padding: 20px;">THE BAND | We love music</h1>
+  </header>
+
+  <!-- About Section -->
+  <section id="band">
+    <h2>THE BAND</h2>
+    <p><em>We love music</em></p>
+    <p>
+      We have created a fictional band website. Lorem ipsum dolor sit amet,
+      consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+      et dolore magna aliqua.
+    </p>
+
+    <div class="band-members">
+      <div class="band-member">
+        <p>John</p>
+        <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="John" />
+      </div>
+      <div class="band-member">
+        <p>Paul</p>
+        <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Paul" />
+      </div>
+      <div class="band-member">
+        <p>Ringo</p>
+        <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Ringo" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Tour Section -->
+  <section id="tour" style="background-color: black; color: white;">
+    <h2>TOUR DATES</h2>
+    <p><em>Remember to book your tickets!</em></p>
+
+    <ul class="tour-list">
+      <li>September - <strong>Sold out</strong></li>
+      <li>October - <strong>Almost sold out</strong></li>
+      <li>November - <strong>Available</strong></li>
+    </ul>
+
+    <div style="display: flex; justify-content: space-around; margin-top: 20px;">
+      <div style="width: 30%; background-color: #222; padding: 10px; border-radius: 8px;">
+        <img src="https://www.w3schools.com/w3images/newyork.jpg" alt="New York" style="width: 100%;" />
+        <p><b>New York</b></p>
+        <p>Fri 27 Nov 2025</p>
+        <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+        <button>Buy Tickets</button>
+      </div>
+      <div style="width: 30%; background-color: #222; padding: 10px; border-radius: 8px;">
+        <img src="https://www.w3schools.com/w3images/paris.jpg" alt="Paris" style="width: 100%;" />
+        <p><b>Paris</b></p>
+        <p>Sat 28 Nov 2025</p>
+        <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+        <button>Buy Tickets</button>
+      </div>
+      <div style="width: 30%; background-color: #222; padding: 10px; border-radius: 8px;">
+        <img src="https://www.w3schools.com/w3images/sanfran.jpg" alt="San Francisco" style="width: 100%;" />
+        <p><b>San Francisco</b></p>
+        <p>Sun 29 Nov 2025</p>
+        <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+        <button>Buy Tickets</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>CONTACT</h2>
+    <p><em>Fan? Drop a note!</em></p>
+
+    <div style="max-width: 600px; margin: 0 auto; text-align: left;">
+      <p><b>Address:</b> Chicago, US</p>
+      <p><b>Phone:</b> +00 151515</p>
+      <p><b>Email:</b> mail@mail.com</p>
+
+      <form action="/action_page.php" target="_blank">
+        <label>Name:</label><br />
+        <input type="text" name="Name" placeholder="Name" required /><br />
+        <label>Email:</label><br />
+        <input type="email" name="Email" placeholder="Email" required /><br />
+        <label>Message:</label><br />
+        <textarea name="Message" placeholder="Message" required rows="4"></textarea><br />
+        <button type="submit">SEND</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Map Image -->
+  <div style="max-width: 800px; margin: 40px auto;">
+    <img src="https://www.w3schools.com/w3images/map.jpg" alt="Map" style="width: 100%; border-radius: 8px;" />
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>Follow us on social media!</p>
+    <p>Powered by simple HTML & CSS</p>
+  </footer>
+
+</body>
+</html>

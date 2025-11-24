@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Moving Box Animation</title>
+  <style>
+    .box {
+      width: 100px;
+      height: 100px;
+      background-color: #4CAF50;
+      position: relative; /* Needed for left property */
+      animation: moveRight 3s linear infinite; /* Animation name, duration, type, loop */
+    }
+
+    /* Keyframes define the animation */
+    @keyframes moveRight {
+      0% { left: 0; }
+      50% { left: 300px; } /* Move 300px to the right */
+      100% { left: 0; }    /* Return to start */
+    }
+
+    /* Optional: center the box vertically */
+    body {
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      height: 100vh;
+      background-color: #f0f0f0;
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box"></div>
+
+</body>
+</html>
